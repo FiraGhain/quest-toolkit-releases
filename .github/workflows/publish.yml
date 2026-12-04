@@ -1,0 +1,28 @@
+# Turns whatever is in dist/ into a GitHub release, so the app's updater can find it.
+# Push a new latest.json + signed setup .exe into dist/ and this publishes vX.Y.Z.
+name: Publish release
+on:
+  push:
+    branches: [main]
+    paths: ["dist/latest.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create release from dist/
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VERSION=$(jq -r .version dist/latest.json)
+          NOTES=$(jq -r '.notes // ""' dist/latest.json)
+          TAG="v$VERSION"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "$TAG already exists; replacing its files"
+            gh release upload "$TAG" dist/latest.json dist/*.exe --clobber
+          else
+            gh release create "$TAG" dist/latest.json dist/*.exe --title "Quest Toolkit $VERSION" --notes "$NOTES" --latest
+          fi
