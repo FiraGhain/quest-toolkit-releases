@@ -1,11 +1,11 @@
 {
-  "version": "0.9.0",
-  "notes": "Chapter builder: lay out each update with story text between events, battles and sheet updates; reader settings for dice, checks and HP; warnings when an edit changes something already in the chapter; export full sheets or only changes.",
-  "pub_date": "2026-12-04T19:08:27.345Z",
+  "version": "0.10.0",
+  "notes": "Copy a character with each section shared, copied under a new name, or empty; unique names; save a sheet as a quick set; picked templates new to the quest are shown apart.",
+  "pub_date": "2026-12-04T20:07:34.076Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRjBFUFBXeXpQZmlwZ1AzQWIrb3Q1SlVXTGxxeXBNN2NFKzNFN0p6dWpGN01Xb3UzR2JDM1p6dDJ2cE1qdEd0UFgzb2ZJMDhZTUVSNytUNW8xU3ZoQ3YzZEhEVzlhaWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDExMjgyCWZpbGU6UXVlc3QgVG9vbGtpdF8wLjkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45LjAKV2ZuZ1UxQW1Xbm9IN0EzTDBSUk12R1B6OGdPcFJlYUFQaUVVbUpXSmYxMDI5cnVDeTZvSlVMRDNGR3RDRVBxWEZReVJBWUJtdU5RL3h0Y25MOUhNQmc9PQo=",
-      "url": "https://github.com/FiraGhain/quest-toolkit-releases/releases/download/v0.9.0/Quest.Toolkit_0.9.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRjBFUFBXeXpQZnVPbXFoRzNWTVBsaFF5eVVYQlZTK1UyUCtVTk1md1ZyMm45Wk5EV21yV1lGWDJ1SlI2ZGhjK1VZZ092WmtYQi9RVTFyZEFnZnNPWllsK0xRaDdSUEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE0ODQ5CWZpbGU6UXVlc3QgVG9vbGtpdF8wLjEwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTAuMAorUUFyekZvVVFZWTMxdFdvd21IYXdNWk90QmVNVUNoVTIzT1MyL2N2WGRhUDZSR2J6VldaQ0hSZmtqWWMyWnFOMVZEcDd0Ykt4NUx3ckdkVFJxZ0ZBZz09Cg==",
+      "url": "https://github.com/FiraGhain/quest-toolkit-releases/releases/download/v0.10.0/Quest.Toolkit_0.10.0_x64-setup.exe"
     }
   }
 }
