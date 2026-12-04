@@ -1,11 +1,11 @@
 {
-  "version": "0.4.0",
-  "notes": "New: template library and starter kits, chapter log with events and dice rolls, and a preview of every change before you publish.",
-  "pub_date": "2026-12-04T17:17:13.530Z",
+  "version": "0.5.0",
+  "notes": "New: vote tally. Paste a thread link to count [X] votes since the last threadmark, veto lines, and post the tally.",
+  "pub_date": "2026-12-04T17:31:52.392Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRjBFUFBXeXpQZnMvU1hTSVl1VDJkL2tRMlZhSGQvU0h1dE12SnJFSG1UTitIOHNzeGFPdWI1R1hNTUZSeTUwQUNJUFFqZFRNaTlKcG1UZlMvVXJkYWdYN0hheW85SXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDA0NjA4CWZpbGU6UXVlc3QgVG9vbGtpdF8wLjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjAKaVQxYjY3TGFOSTVXYit5b205cVdsN3ZIVFJ4UUY4VEZTVERXVDMyNXM0ZEhWTHI0ZkI2M29RczFuQXo5WWtWRXF1aWg0d2N1THEwbnluZ2Ewdzk2QlE9PQo=",
-      "url": "https://github.com/FiraGhain/quest-toolkit-releases/releases/download/v0.4.0/Quest.Toolkit_0.4.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRjBFUFBXeXpQZm5KRVpOcXo5UmsrRlJSdDVpNDdiOUNocmdhbmRyTFRFMlBSd1NQa3JuMHJKQXZqdG0wK1o3S0pJcWU3SnpnRVhkSTJxZzduRVhIbnczUnFiZG9DT0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDA1NDg1CWZpbGU6UXVlc3QgVG9vbGtpdF8wLjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjAKenc4UlhaeDBFeklaUnZJZ1hrUUkvVVlVeml1L0pkUGxXbVFjVlpVOE4rVzNTZ3I1Tm5sOGhCS005R2dYencvdW5xSnlqMUY2ejl4bWIyb0NVd3d2Q1E9PQo=",
+      "url": "https://github.com/FiraGhain/quest-toolkit-releases/releases/download/v0.5.0/Quest.Toolkit_0.5.0_x64-setup.exe"
     }
   }
 }
