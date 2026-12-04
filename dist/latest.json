@@ -1,11 +1,11 @@
 {
-  "version": "0.6.0",
-  "notes": "",
-  "pub_date": "2026-12-04T17:49:25.771Z",
+  "version": "0.7.0",
+  "notes": "Switch between quests, sidebar views for every system, a section picker when adding characters, and Settings.",
+  "pub_date": "2026-12-04T18:14:15.901Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRjBFUFBXeXpQZmxNQ3l4ZElRUUovbkdPTlhDc2FGWVZZNWo4cGdJdVBPR2hqWnJtWkJzVk9lclZJZlVKZ2k5ajJrajFrK09pc2dDZlhXYmhpbTQ5dk05OWFFbFRNQUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDA2NTQ0CWZpbGU6UXVlc3QgVG9vbGtpdF8wLjYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjAKTjhpWnkxMXJTbkthcEs0WHFqdUlHSFlaTEtpQ3VTUFovMGN2eUJHTVBWTE03ejk1ajFFM2hBeHZIdVY0QkJ6eHVicWNKbitMb2xJWmU3elFCSUxIQ0E9PQo=",
-      "url": "https://github.com/FiraGhain/quest-toolkit-releases/releases/download/v0.6.0/Quest.Toolkit_0.6.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRjBFUFBXeXpQZnQvcFJzSkpnR2krcy9PS0hOVVJmeDBzS2svVStSek02SEhxdlZNZXVOb1ZiWi9lOFlsN2oyRlhxOEdFZjBjcTgzek5TM3IrVEFWamZVZy9JeGlVRVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDA4MDQzCWZpbGU6UXVlc3QgVG9vbGtpdF8wLjcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjAKVVl5WkM0VEJkU1ZTUGFPazhLS3BNMzY0Zk10ZUxVYWxPemFKQm9XMmNERjFvdEdJL2NJb0UydjlHQktSZ3lWK3VsUU14K1NiZE1oZlpjUlZvZ3FUREE9PQo=",
+      "url": "https://github.com/FiraGhain/quest-toolkit-releases/releases/download/v0.7.0/Quest.Toolkit_0.7.0_x64-setup.exe"
     }
   }
 }
