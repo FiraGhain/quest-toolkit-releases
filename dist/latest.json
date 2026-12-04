@@ -1,0 +1,11 @@
+{
+  "version": "0.3.0",
+  "notes": "New: Section types editor. Build your own power systems and stat blocks, try them out, and share them.",
+  "pub_date": "2026-12-04T16:45:05.436Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRjBFUFBXeXpQZnZ2WktFdGNvNGNoOStzR3BCVENVLzQ0S0NmY3c4NGZSLytZYlJsUUZPS3R1VGI5dHRuUHF2eTZZUm5HcXE0MUNTOEZmOTcxdlRpZU55NkNLb3JJSFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDAyNjk5CWZpbGU6UXVlc3QgVG9vbGtpdF8wLjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjAKbkhWWExNeGx5N0JQZGh3NjljVGsxQ2tybmdobVBHSVNRTmVhUUU2VWd1U1REV040Uzg0bWFRNzU5MWZ6c0kya3ZUbmlMYmVoNTFERkw5NzljYjdhQ1E9PQo=",
+      "url": "https://github.com/FiraGhain/quest-toolkit-releases/releases/download/v0.3.0/Quest.Toolkit_0.3.0_x64-setup.exe"
+    }
+  }
+}
