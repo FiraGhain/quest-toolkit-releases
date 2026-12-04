@@ -1,11 +1,11 @@
 {
-  "version": "0.11.1",
-  "notes": "Wording tidy-up: the app talks about BBCode and plain text without naming forums.",
-  "pub_date": "2026-12-04T21:12:38.828Z",
+  "version": "0.12.0",
+  "notes": "Roll builder: link rolls to characters, use stats inside dice like 1d20+{{Stealth}}, label one-off modifiers, tag rolls, and add roll-modifier rules for traits, one-off buffs and stat-based penalties. Plans are now saved with the quest.",
+  "pub_date": "2026-12-04T22:19:50.364Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRjBFUFBXeXpQZnBkTHozQWJ4a0ExSHE4TmMrWkRuN3c1a1d3MHdzaUEwYkhwUmR3ckRIMko2MndRc1JoaXZXbW9LNlEzMktkYjhLV3hxNG9ieUZvM1NWaHRQMnExVmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE4NzU0CWZpbGU6UXVlc3QgVG9vbGtpdF8wLjExLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTEuMQpRVDN4UnhRY28veGhUMUFyNmphM290SFg3SUt3em04eXNoTmhVR0JGUTZZWVZ5UmFaMkJWZnVQZmNlTWl5dTdVTzBuM0ovOVI5bUV6MnV0d3M1ckdBdz09Cg==",
-      "url": "https://github.com/FiraGhain/quest-toolkit-releases/releases/download/v0.11.1/Quest.Toolkit_0.11.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRjBFUFBXeXpQZnA0YlhhVE41dCtVVkdreXRBbzN3eDMxUzVaNVh1ZElDN2krSEJlS3pUdWY3MWd0Q1UwWUdzdE44Rk1lLy94SFNnVC9SZXJVUCs1eHdpbkd3a1pKL0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDIyNzgxCWZpbGU6UXVlc3QgVG9vbGtpdF8wLjEyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMApNTThzUFFyRysyT0wwUGQ2cFpobE9TNXE0Y0NabXNSRlhIMHpWVkhwb3BvckpoYzBtZUdyS2IydFlKM3puV1UwRjY5Rkp1NlhUUWdnV1k2Z25ZY2FBZz09Cg==",
+      "url": "https://github.com/FiraGhain/quest-toolkit-releases/releases/download/v0.12.0/Quest.Toolkit_0.12.0_x64-setup.exe"
     }
   }
 }
