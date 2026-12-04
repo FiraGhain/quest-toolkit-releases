@@ -1,11 +1,11 @@
 {
-  "version": "0.11.0",
-  "notes": "Guided setup for new quests; undo and reset in battles; discard chosen changes from this chapter; clearer wording throughout.",
-  "pub_date": "2026-12-04T20:26:17.652Z",
+  "version": "0.11.1",
+  "notes": "Wording tidy-up: the app talks about BBCode and plain text without naming forums.",
+  "pub_date": "2026-12-04T21:12:38.828Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRjBFUFBXeXpQZm5MRW8xMFU5MGFzWlZ2TGFYUjdSamxZblE2eHVpM0xmMHJaMUV1WVFubDJ0YlJsUEtuZ0t6VEVJL2N2TmkramVpVGplWmpXNktpNmgwVWtzanpSMVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE1OTY5CWZpbGU6UXVlc3QgVG9vbGtpdF8wLjExLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTEuMApqYlNQNjVCOW5BeFVKeEZ1S3d0TVY3bkF4Rm4xdkpYb0RSOXRCU2lrazFEUGNUaDQ0dWFGWjFWY0pXYmk3RlNncnIxa2RWZHkyVjhudkVBdzNobmdCQT09Cg==",
-      "url": "https://github.com/FiraGhain/quest-toolkit-releases/releases/download/v0.11.0/Quest.Toolkit_0.11.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRjBFUFBXeXpQZnBkTHozQWJ4a0ExSHE4TmMrWkRuN3c1a1d3MHdzaUEwYkhwUmR3ckRIMko2MndRc1JoaXZXbW9LNlEzMktkYjhLV3hxNG9ieUZvM1NWaHRQMnExVmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE4NzU0CWZpbGU6UXVlc3QgVG9vbGtpdF8wLjExLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTEuMQpRVDN4UnhRY28veGhUMUFyNmphM290SFg3SUt3em04eXNoTmhVR0JGUTZZWVZ5UmFaMkJWZnVQZmNlTWl5dTdVTzBuM0ovOVI5bUV6MnV0d3M1ckdBdz09Cg==",
+      "url": "https://github.com/FiraGhain/quest-toolkit-releases/releases/download/v0.11.1/Quest.Toolkit_0.11.1_x64-setup.exe"
     }
   }
 }
