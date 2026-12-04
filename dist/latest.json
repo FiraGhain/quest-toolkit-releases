@@ -1,11 +1,11 @@
 {
-  "version": "0.5.0",
-  "notes": "New: vote tally. Paste a thread link to count [X] votes since the last threadmark, veto lines, and post the tally.",
-  "pub_date": "2026-12-04T17:31:52.392Z",
+  "version": "0.6.0",
+  "notes": "",
+  "pub_date": "2026-12-04T17:49:25.771Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRjBFUFBXeXpQZm5KRVpOcXo5UmsrRlJSdDVpNDdiOUNocmdhbmRyTFRFMlBSd1NQa3JuMHJKQXZqdG0wK1o3S0pJcWU3SnpnRVhkSTJxZzduRVhIbnczUnFiZG9DT0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDA1NDg1CWZpbGU6UXVlc3QgVG9vbGtpdF8wLjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjAKenc4UlhaeDBFeklaUnZJZ1hrUUkvVVlVeml1L0pkUGxXbVFjVlpVOE4rVzNTZ3I1Tm5sOGhCS005R2dYencvdW5xSnlqMUY2ejl4bWIyb0NVd3d2Q1E9PQo=",
-      "url": "https://github.com/FiraGhain/quest-toolkit-releases/releases/download/v0.5.0/Quest.Toolkit_0.5.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRjBFUFBXeXpQZmxNQ3l4ZElRUUovbkdPTlhDc2FGWVZZNWo4cGdJdVBPR2hqWnJtWkJzVk9lclZJZlVKZ2k5ajJrajFrK09pc2dDZlhXYmhpbTQ5dk05OWFFbFRNQUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDA2NTQ0CWZpbGU6UXVlc3QgVG9vbGtpdF8wLjYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjAKTjhpWnkxMXJTbkthcEs0WHFqdUlHSFlaTEtpQ3VTUFovMGN2eUJHTVBWTE03ejk1ajFFM2hBeHZIdVY0QkJ6eHVicWNKbitMb2xJWmU3elFCSUxIQ0E9PQo=",
+      "url": "https://github.com/FiraGhain/quest-toolkit-releases/releases/download/v0.6.0/Quest.Toolkit_0.6.0_x64-setup.exe"
     }
   }
 }
