@@ -1,11 +1,11 @@
 {
-  "version": "0.18.0",
-  "notes": "Status effects that wear off by round or chapter, a library of enemies and NPCs with level scaling, bulk edits for whole groups, a timeline of every character by chapter, automatic backups, and a forum-style preview with dark, light and phone views.",
-  "pub_date": "2026-12-05T03:16:03.522Z",
+  "version": "0.19.0",
+  "notes": "",
+  "pub_date": "2026-12-05T03:52:35.627Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRjBFUFBXeXpQZnFhNlVRK0VJT3luTWlrU0pwLzRSMnQ5UHJyTVl3ZlFNOEZHSTRXSWFVSUl5R1hxMnRVMS9SdTNPSXpwTlV4Y1k1TW02Y3hsTTcxZVVOU1NmNlM4dWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQwNTUzCWZpbGU6UXVlc3QgVG9vbGtpdF8wLjE4LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTguMApSaStLSnRRYTRNZHc2T1VwdHZXTUl6SkVCcC9UV002ak81QnJVaDRDaDRhd3MwTUkyZzIwbjhnSEZaQmpHZk5KaDREZGpZcVUxQkVVSGNnTnVycUhBZz09Cg==",
-      "url": "https://github.com/FiraGhain/quest-toolkit-releases/releases/download/v0.18.0/Quest.Toolkit_0.18.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRjBFUFBXeXpQZm5yVGI4Mk0wSUUwa1Y4cU1vemdxYVprdVd3S0llNnRNNjk0NEZhWWh6QUdzUFBTUVBDdXhvTUZZT0llU08wUnhLZkY4Y2JadW5TSnBOWlRFUGJpMkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQyNzQwCWZpbGU6UXVlc3QgVG9vbGtpdF8wLjE5LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTkuMApYWk9WbDU3MHhlRGxNNkVnamJDUlJLZEhCemJyeDZjaTU5WUJMYWFlNHgvL0hRVHJBZkVWWXRGKytOWW9jRE9yR0c4WTFwSzlwZVB5dDMvdHJHQU5BUT09Cg==",
+      "url": "https://github.com/FiraGhain/quest-toolkit-releases/releases/download/v0.19.0/Quest.Toolkit_0.19.0_x64-setup.exe"
     }
   }
 }
