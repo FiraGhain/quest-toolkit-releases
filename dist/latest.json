@@ -1,11 +1,11 @@
 {
-  "version": "0.14.0",
-  "notes": "Rules now live in one place, grouped into battle rules and roll rules. A battle's settings only choose which battle rules that fight uses and can give it its own natural-roll rules. Vote counting has been taken out for now.",
-  "pub_date": "2026-12-05T00:22:48.126Z",
+  "version": "0.15.0",
+  "notes": "Guided setup now asks how HP, defence, attacks and damage work, and whether there are named moves; Rules > Battle setup keeps the answers. Tags explain which rules use them. Tidier stat links with examples from your own stats. A new sword-and-board example quest, 11 new templates and a Fantasy adventure kit. Fix: deleting your last quest no longer brings back an old one.",
+  "pub_date": "2026-12-05T00:49:57.550Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRjBFUFBXeXpQZnVVUndmbHhZemhRdDVuTkVMWk5HTHIxNmVvUnNWL2YzMjJrYmNZalVvR0lMVlRocFNlSGI1TWdZcWxLNVFMZTJUOXE4WUxMcmlNQmhZTHpMMjl6aGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDMwMTYzCWZpbGU6UXVlc3QgVG9vbGtpdF8wLjE0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTQuMApDbEFpT08waHBocExSa293LzFXUDg3ZFV1c0pLcks5ZE05SU95WnprQWk0Q2s4d2JnQlhSTXFtZkF1MWU5TkxuRkk3ZEQxNjBjUTVTdGhiUzVnOE9Ddz09Cg==",
-      "url": "https://github.com/FiraGhain/quest-toolkit-releases/releases/download/v0.14.0/Quest.Toolkit_0.14.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRjBFUFBXeXpQZmlQL0E1azJzMXAyRFpDZGlNdE9oN1k1Z0syR2lOdlluaVFVd0FlbzNRWnFsZlNiSHRJMDN1MHdYMWQvcGh1SDVPLzZxakcraEk2T0dmRGNtSEpHVGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDMxNzg3CWZpbGU6UXVlc3QgVG9vbGtpdF8wLjE1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTUuMApZZm1aMHFsZUZRUmw3WVE2YWZ1ME9iOGNUeEl4bVYzWFV1alRJdFcvUHNpVXdrV2FGV0o1MzdTWFhRdnp2clg2RnQvZ1RiMWk4djFsWXlDRDg4QjBBQT09Cg==",
+      "url": "https://github.com/FiraGhain/quest-toolkit-releases/releases/download/v0.15.0/Quest.Toolkit_0.15.0_x64-setup.exe"
     }
   }
 }
