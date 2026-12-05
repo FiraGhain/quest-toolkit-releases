@@ -1,11 +1,11 @@
 {
-  "version": "0.15.0",
-  "notes": "Guided setup now asks how HP, defence, attacks and damage work, and whether there are named moves; Rules > Battle setup keeps the answers. Tags explain which rules use them. Tidier stat links with examples from your own stats. A new sword-and-board example quest, 11 new templates and a Fantasy adventure kit. Fix: deleting your last quest no longer brings back an old one.",
-  "pub_date": "2026-12-05T00:49:57.550Z",
+  "version": "0.16.0",
+  "notes": "Guided setup: a first character name is required and finishing opens their sheet; changing the stat set keeps the battle questions in step; tick any number of pools next to HP. Battle setup can use formulas for HP, defence, attack and damage, with a builder and ideas. Moves can be plain attacks, free named moves, or moves that cost a pool or run out.",
+  "pub_date": "2026-12-05T01:36:09.762Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRjBFUFBXeXpQZmlQL0E1azJzMXAyRFpDZGlNdE9oN1k1Z0syR2lOdlluaVFVd0FlbzNRWnFsZlNiSHRJMDN1MHdYMWQvcGh1SDVPLzZxakcraEk2T0dmRGNtSEpHVGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDMxNzg3CWZpbGU6UXVlc3QgVG9vbGtpdF8wLjE1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTUuMApZZm1aMHFsZUZRUmw3WVE2YWZ1ME9iOGNUeEl4bVYzWFV1alRJdFcvUHNpVXdrV2FGV0o1MzdTWFhRdnp2clg2RnQvZ1RiMWk4djFsWXlDRDg4QjBBQT09Cg==",
-      "url": "https://github.com/FiraGhain/quest-toolkit-releases/releases/download/v0.15.0/Quest.Toolkit_0.15.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRjBFUFBXeXpQZmxGaXNFbzdhVFUzaVZ5K2FCY2kzQ1U1aVNFUTE5bHJkYlZGd0tlUTBtR25mbWhHWXhORFBiNVlaMzhqL0cvTUt6MXJSTEZwOE1xMmRvdnlsMXZhSVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDM0NTU5CWZpbGU6UXVlc3QgVG9vbGtpdF8wLjE2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTYuMAowZ3hNVmJHVDhCRlBtdUJEOFFPdmwyNjgxU1RPeVpORTAwcjVURGE3RTJXeGtBTFk3TWsyVmtjSXkrN1dXYytOVjk5OTBlWW1UVVdhTCtuYThDcHlBUT09Cg==",
+      "url": "https://github.com/FiraGhain/quest-toolkit-releases/releases/download/v0.16.0/Quest.Toolkit_0.16.0_x64-setup.exe"
     }
   }
 }
