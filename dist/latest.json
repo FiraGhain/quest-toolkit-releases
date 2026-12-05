@@ -1,11 +1,11 @@
 {
-  "version": "0.22.0",
+  "version": "0.22.1",
   "notes": "",
-  "pub_date": "2026-12-05T14:30:55.180Z",
+  "pub_date": "2026-12-05T14:51:05.013Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRjBFUFBXeXpQZnFCTEZiY01sa0k2WTh2akZ3aWw3Zk1scmh0cEoyZ0Q5bWNQMGtpVGRDQzlGRmR3R0Y5Vkk0dDZQa1NrMlhVOTJUeUd5NzJlZGZJQ0ZZVVVDSndYMFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgxMDQ5CWZpbGU6UXVlc3QgVG9vbGtpdF8wLjIyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjIuMApSU3N5eEhIa21oUnBIdHJSQkRzRHBLOFllZFp5eFNjenlNdWlMSHFqVitaVnhoSnc5OXhiWFRUcWc2RCtSYVlLeDZDMWlzam03SDJkZVYyc1VDUjBBUT09Cg==",
-      "url": "https://github.com/FiraGhain/quest-toolkit-releases/releases/download/v0.22.0/Quest.Toolkit_0.22.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRjBFUFBXeXpQZnFGM1dTaTlaL0lFbW5LM25wWUYxT25abE9IU0pDaFBMTG1hY3RCR0wzQklrNWxhUHhzcXdTK1ZmajZHdm5hdTFMN21ZaWpOdkdLZmU0L1pLM1FxekFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgyMjU5CWZpbGU6UXVlc3QgVG9vbGtpdF8wLjIyLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMjIuMQp6TC9tK29xZnltSHcxR1BLVTRTdDd0dzdOWXRWWmc0bVE5LzhIZ25qU01YK05aeWN3OS9SZE4yWmtCNFI0aDhvd2k1SzZid0Z0ejFINU5iNmVsOC9BZz09Cg==",
+      "url": "https://github.com/FiraGhain/quest-toolkit-releases/releases/download/v0.22.1/Quest.Toolkit_0.22.1_x64-setup.exe"
     }
   }
 }
